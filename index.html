@@ -1944,12 +1944,23 @@
 (async function(){
   const SUPABASE_URL = "https://pmzghidkwdfbmqoigwre.supabase.co";
   const SUPABASE_KEY = "sb_publishable_sQVxWnWkm2D_0TXIoULwKQ_oyHD3PQw";
+  let dataAccessToken=null;
   let dataSessionRejected=false;
   const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
     global:{
       async fetch(input,options){
+        const url=new URL(input instanceof Request ? input.url : String(input),SUPABASE_URL);
+        const isDataRequest=url.origin===SUPABASE_URL && url.pathname.startsWith("/rest/v1/");
+        if(isDataRequest && dataAccessToken){
+          const headers=new Headers(options?.headers ?? (input instanceof Request ? input.headers : undefined));
+          const authorization=headers.get("Authorization");
+          if(!authorization || authorization==="Bearer "+SUPABASE_KEY){
+            headers.set("Authorization","Bearer "+dataAccessToken);
+            options={...options,headers};
+          }
+        }
         const response=await window.fetch(input,options);
-        if(response.status===401 && new URL(response.url || String(input),SUPABASE_URL).pathname.startsWith("/rest/v1/")){
+        if(isDataRequest && response.status===401){
           dataSessionRejected=true;
         }
         return response;
@@ -5214,6 +5225,7 @@ $('navigationSave').addEventListener('click',async()=>{
   }
 
   function applySession(session){
+    dataAccessToken=session?.access_token||null;
     const nextUser=session?.user||null;
     const sameApprovedUser=!!(
       nextUser?.id &&
@@ -5321,6 +5333,7 @@ $('navigationSave').addEventListener('click',async()=>{
 
     if(event==="TOKEN_REFRESHED"){
       if(nextSession){
+        dataAccessToken=nextSession.access_token||null;
         rememberSession(nextSession);
         currentUser=nextSession.user||currentUser;
       }
