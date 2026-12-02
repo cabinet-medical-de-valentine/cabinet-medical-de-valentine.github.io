@@ -13,7 +13,7 @@
   .card > .card-body { color: var(--val-ink); }
   .card .card-body :is(.hint,.muted,.empty,.field label,.mutedline,.recipe-note,.craft-order-provider,.supplier-edit-title) { color: var(--val-muted); }
   .card .card-body :is(.resource-name,.money) { color: var(--val-ink); }
-  .card .card-body :is(.currency-input::after) { color: var(--val-muted); }
+  .card .card-body .currency-input::after { color: var(--val-muted); }
   .card .card-body :is(.good,.status-approved):not(button):not(.btn) { color: var(--val-green); }
   .card .card-body :is(.bad,.status-revoked):not(button):not(.btn) { color: var(--val-red); }
   .card .card-body .status-pending, .auth-card .status-pending { color: #704b16; }
@@ -36,6 +36,7 @@
   .card .smoke-color:has(.red) { color: #912921; }
   /* Les cases sombres du tableau de recettes et les groupes fournisseurs font exception. */
   .card .recipe-matrix tbody td:first-child { color: var(--val-cream) !important; background: #39492e; }
+  .card .recipe-matrix tbody td:first-child :is(strong,.resource-name,.hint,.muted) { color: var(--val-cream) !important; }
   .card .supplier-directory .location-name { color: inherit; }
   .card :is(.supplier-group-row,.supplier-place-row) td,
   .card :is(.supplier-group-row,.supplier-place-row) td :is(strong,small,.muted,.hint,.location-name,.supplier-product) { color: var(--val-cream) !important; }
@@ -87,6 +88,7 @@
   #bureau .bureau-typing-dots i { background: #514638; }
   #pharmacy .pharmacy-glass-ledger-foot,#pharmacy .pharmacy-empty { color: var(--val-muted) !important; }
   .card .westlegacy-panel :is(h3,p,.hint,.muted) { color: var(--val-cream) !important; }
+  .card .westlegacy-panel { background-color: #263321; }
   .sidebar .telegram :is(small,strong) { color: var(--val-ink) !important; }
   .sidebar #organizeNavigation { opacity: 1; color: var(--val-cream) !important; }
   .sidebar .sync-state.ok { color: #c0f1b3; }
