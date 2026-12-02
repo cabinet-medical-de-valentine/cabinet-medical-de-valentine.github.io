@@ -148,7 +148,7 @@
     .smoke-color{display:flex;align-items:center;gap:8px;font-weight:bold;text-transform:uppercase;color:#ecf3ce}
     .smoke-dot{width:15px;height:15px;border-radius:50%;display:inline-block;flex:0 0 15px;border:1px solid rgba(255,255,255,.45);box-shadow:0 0 0 2px rgba(0,0,0,.22)}
     .smoke-dot.white{background:#f4f1df}
-    .smoke-dot.blue{background:#8e8f66}
+    .smoke-dot.blue{background:#348cff}
     .smoke-dot.pink{background:#ff70bf}
     .smoke-dot.green{background:#42d36b}
     .smoke-dot.red{background:#f04435}
