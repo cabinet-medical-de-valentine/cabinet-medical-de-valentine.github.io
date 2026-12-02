@@ -87,8 +87,11 @@
   #bureau .bureau-file-preview button { color: var(--val-red); }
   #bureau .bureau-typing-dots i { background: #514638; }
   #pharmacy .pharmacy-glass-ledger-foot,#pharmacy .pharmacy-empty { color: var(--val-muted) !important; }
-  .card .westlegacy-panel :is(h3,p,.hint,.muted) { color: var(--val-cream) !important; }
-  .card .westlegacy-panel { background-color: #263321; }
+  /* WestLegacy est une surface de parchemin, pas un panneau sombre. */
+  #westlegacy .card-body.westlegacy-panel { color: var(--val-ink) !important; }
+  #westlegacy .card-body.westlegacy-panel h3 { color: #39291d !important; }
+  #westlegacy .card-body.westlegacy-panel :is(p,.hint,.muted,small) { color: #514638 !important; }
+  #westlegacy .card-body.westlegacy-panel .btn { color: #fff6e3 !important; }
   .sidebar .telegram :is(small,strong) { color: var(--val-ink) !important; }
   .sidebar #organizeNavigation { opacity: 1; color: var(--val-cream) !important; }
   .sidebar .sync-state.ok { color: #c0f1b3; }
