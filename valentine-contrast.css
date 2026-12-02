@@ -96,3 +96,39 @@
   .sidebar .sync-state.bad { color: #ffc1b6; }
   .footer,#medicineGuide .guide-counter { color: var(--val-cream); text-shadow: 0 1px 3px #000,0 1px 6px #000; }
 }
+
+/* Couverture illustrée sans texte intégré : afficher les inscriptions HTML. */
+@media screen {
+  #consultations .book-cover {
+    color: #ffe3a3;
+  }
+  #consultations .book-cover-title,
+  #consultations .book-cover-open {
+    display: block !important;
+    color: #ffe3a3 !important;
+    text-shadow: 0 2px 3px #160b05, 0 0 9px #160b05;
+  }
+  #consultations .book-cover-title {
+    top: 36%;
+    left: 22%;
+    right: 12%;
+  }
+  #consultations .book-cover-title small {
+    display: block;
+    font-size: clamp(12px, 1.65vw, 19px);
+    font-weight: 600;
+    letter-spacing: 2px;
+  }
+  #consultations .book-cover-title strong {
+    font-size: clamp(22px, 3vw, 43px);
+    font-weight: 600;
+    margin: 18px 0;
+  }
+  #consultations .book-cover-title em { font-size: clamp(14px, 2vw, 20px); }
+  #consultations .book-cover-open { bottom: 17%; font-weight: 600; font-size: clamp(10px, 1.3vw, 13px); }
+  @media (max-width: 500px) {
+    #consultations .book-cover-title strong { margin: 8px 0; font-size: clamp(17px, 5vw, 25px); }
+    #consultations .book-cover-title small { font-size: clamp(9px, 3vw, 13px); letter-spacing: 1px; }
+    #consultations .book-cover-open { font-size: 9px; letter-spacing: 1px; }
+  }
+}
