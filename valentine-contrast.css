@@ -1,0 +1,96 @@
+/* Valentine – correction ciblée des contrastes, sans modifier la disposition. */
+@media screen {
+  :root {
+    --val-ink: #29231a;
+    --val-muted: #514638;
+    --val-cream: #fff6e3;
+    --val-light-muted: #e4dcc7;
+    --val-green: #315329;
+    --val-red: #842b24;
+    --val-dark: #263321;
+  }
+  /* Parchemin : texte sombre, y compris les libellés historiques en doré. */
+  .card > .card-body { color: var(--val-ink); }
+  .card .card-body :is(.hint,.muted,.empty,.field label,.mutedline,.recipe-note,.craft-order-provider,.supplier-edit-title) { color: var(--val-muted); }
+  .card .card-body :is(.resource-name,.money) { color: var(--val-ink); }
+  .card .card-body :is(.currency-input::after) { color: var(--val-muted); }
+  .card .card-body :is(.good,.status-approved):not(button):not(.btn) { color: var(--val-green); }
+  .card .card-body :is(.bad,.status-revoked):not(button):not(.btn) { color: var(--val-red); }
+  .card .card-body .status-pending, .auth-card .status-pending { color: #704b16; }
+  .auth-card .status-approved { color: var(--val-green); }
+  .auth-card .status-revoked { color: var(--val-red); }
+  .card .card-body .craft-order-provider.bad { color: var(--val-red); }
+  .card .card-body .warning { color: var(--val-red); }
+  #recentPanel strong { color: #713e18 !important; }
+  #lowStockPanel strong { color: #842b24 !important; }
+  .card .card-body [style*="color:#b7a17a"],
+  .card .card-body [style*="color:#ecd69e"] { color: var(--val-ink) !important; }
+  .card #cashBig { color: var(--val-green) !important; }
+  .card .orders-payment-summary :is(span,small) { color: var(--val-muted); }
+  .card .orders-payment-summary strong { color: var(--val-ink); }
+  .card .pricing-table .pricing-na { color: #703b2c; }
+  .card .smoke-color { color: #484033; }
+  .card .smoke-color:has(.blue) { color: #254c83; }
+  .card .smoke-color:has(.pink) { color: #8d285e; }
+  .card .smoke-color:has(.green) { color: #28582f; }
+  .card .smoke-color:has(.red) { color: #912921; }
+  /* Les cases sombres du tableau de recettes et les groupes fournisseurs font exception. */
+  .card .recipe-matrix tbody td:first-child { color: var(--val-cream) !important; background: #39492e; }
+  .card .supplier-directory .location-name { color: inherit; }
+  .card :is(.supplier-group-row,.supplier-place-row) td,
+  .card :is(.supplier-group-row,.supplier-place-row) td :is(strong,small,.muted,.hint,.location-name,.supplier-product) { color: var(--val-cream) !important; }
+  .card .supplier-group-total { color: var(--val-cream); background: #263321; }
+  .card .supplier-empty-row td { color: var(--val-muted) !important; }
+  .orders-table .order-status.status-a-commander { color: #fff5dc; background: #655027; }
+  .orders-table .order-status.status-en-cours { color: #efffed; background: #315329; }
+  .orders-table .order-status.status-livre { color: #fff0e8; background: #842b24; }
+  .orders-table .order-status:disabled { opacity: 1; }
+  /* Formulaires clairs : un fond constant, texte et indications lisibles. */
+  .card :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=color]),select,textarea),
+  .auth-card :is(input:not([type=checkbox]):not([type=radio]),select,textarea) { background: #fff9ed; color: var(--val-ink); }
+  .card :is(input,textarea)::placeholder,
+  .auth-card :is(input,textarea)::placeholder,
+  .book-report .book-inline-field::placeholder { color: #635848; opacity: 1; }
+  .card select option,.auth-card select option { background: #fff9ed; color: var(--val-ink); }
+  .btn:disabled { opacity: 1; filter: none; background: #ded8c8 !important; color: #554d40 !important; }
+  /* Carnets : distinguer la couverture/l'index sombres des pages claires. */
+  #consultations .book-directory, #consultations .book-directory #bookIndex { color: var(--val-cream); }
+  #consultations #bookIndex .book-tab,
+  #consultations #bookIndex .book-divider > summary { color: var(--val-cream) !important; }
+  #consultations #bookIndex .book-tab:hover,
+  #consultations #bookIndex .book-tab.selected { color: #fff6e3 !important; background: #465837; }
+  #consultations #bookIndex .book-divider small { color: var(--val-light-muted); opacity: 1; }
+  #consultations .book-directory :is(.book-subtab,.book-notice,.hint,.muted),
+  .book-directory .book-report-moves { color: var(--val-light-muted) !important; }
+  .book-directory .book-report-move:not(:disabled) { opacity: 1; }
+  #notebooksAdmin #adminNotebookIndex .admin-notebook-link,
+  #notebooksAdmin #adminNotebookIndex .admin-notebook-group > summary,
+  #notebooksAdmin #adminNotebookIndex .admin-notebook-group > summary small { color: var(--val-cream) !important; }
+  .book-paper :is(.book-kicker,.book-folio,.book-notice,.hint,.muted),
+  .admin-notebook-paper :is(.hint,.muted) { color: var(--val-muted) !important; }
+  .book-paper .book-oath p:first-child:first-letter { color: #785122; }
+  .book-paper .book-ornament { color: #785122; }
+  .book-dialog :is(label,.hint,.muted),.supplier-add-dialog :is(label,.hint,.muted) { color: var(--val-light-muted); }
+  .book-dialog :is(input,textarea)::placeholder,.supplier-add-dialog input::placeholder { color: #c9c4b5; opacity: 1; }
+  /* Ardoise des impayés : ne pas appliquer l'encre noire du parchemin. */
+  #debts .debt-board :is(.debt-kicker,.debt-chalk-note,.debt-field label,.debt-empty,.debt-summary) { color: var(--val-light-muted) !important; }
+  #debts .debt-board .debt-table td { color: var(--val-cream) !important; }
+  #debts .debt-board .debt-money { color: #ffe5a0 !important; }
+  #debts .debt-board .debt-status.late { color: #ffc4bb !important; }
+  #debts .debt-board .debt-status.ok { color: #c9efc8 !important; }
+  #debts .debt-board .debt-field input { color: var(--val-cream); background: #17231f; }
+  #debts .debt-board .debt-field input::placeholder { color: #c5c6b5; opacity: 1; }
+  /* Bureau, pharmacie et navigation. */
+  #bureau .bureau-hint,#bureau .bureau-new-divider,#bureau .bureau-file-preview { color: var(--val-muted) !important; }
+  #bureau .bureau-delete { color: var(--val-red); }
+  #bureau .bureau-file-preview button { color: var(--val-red); }
+  #bureau .bureau-typing-dots i { background: #514638; }
+  #pharmacy .pharmacy-glass-ledger-foot,#pharmacy .pharmacy-empty { color: var(--val-muted) !important; }
+  .card .westlegacy-panel :is(h3,p,.hint,.muted) { color: var(--val-cream) !important; }
+  .sidebar .telegram :is(small,strong) { color: var(--val-ink) !important; }
+  .sidebar #organizeNavigation { opacity: 1; color: var(--val-cream) !important; }
+  .sidebar .sync-state.ok { color: #c0f1b3; }
+  .sidebar .sync-state.busy { color: #ffe2a0; }
+  .sidebar .sync-state.bad { color: #ffc1b6; }
+  .footer,#medicineGuide .guide-counter { color: var(--val-cream); text-shadow: 0 1px 3px #000,0 1px 6px #000; }
+}
