@@ -1,3 +1,4 @@
+@import url("./valentine.css?v=20261202") screen;
 #medicineGuide .guide-shell{max-width:1100px;margin:0 auto}
 #medicineGuide .guide-toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;justify-content:center;margin:0 0 16px}
 #medicineGuide .guide-book{display:grid;grid-template-columns:54px minmax(0,1fr) 54px;gap:14px;align-items:start}
