@@ -43,20 +43,20 @@ th{background:#63432e;color:#fff4dc;border-color:#b3996b}
 .resource-name,.money{color:#f7d99b}
 .footer{color:#e2d2b7;font-size:12px}
 /* Registres clairs, fond uni derrière le texte. Les modules illustrés gardent leurs propres surfaces. */
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .card{background:var(--v-paper);color:var(--v-ink)}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .card:before{border-color:#b5a08038}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) td{background:var(--v-paper);color:var(--v-ink);border-color:#c6b598}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) tbody tr:nth-child(even) td{background:var(--v-alt)}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) tbody tr:hover td{background:#e2d4b7}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.hint,.muted,.empty,.field label,.resource-name,.money,.smoke-color,.craft-stock-box span,.craft-stock-box strong,.recipe-note,.supplier-edit-title,.supplier-directory .location-name,.craft-order-provider,.currency-input:after){color:var(--v-sub)}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.good,.money.good){color:#365326}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.bad,.money.bad){color:#8b2f26}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.btn.good,.btn.danger){color:white}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill{background:#ebdcc0;color:#453622;border-color:#a78c60}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.red{background:#f2d9cf;color:#742b22;border-color:#b77c6d}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.green{background:#dce7cd;color:#314724;border-color:#879e70}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.gold{background:#f3e3bc;color:#604617}
-main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .stock-low{background:#f3d9ce!important;color:#6d281f!important}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .card{background:var(--v-paper);color:var(--v-ink)}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .card:before{border-color:#b5a08038}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) td{background:var(--v-paper);color:var(--v-ink);border-color:#c6b598}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) tbody tr:nth-child(even) td{background:var(--v-alt)}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) tbody tr:hover td{background:#e2d4b7}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) :is(.hint,.muted,.empty,.field label,.resource-name,.money,.smoke-color,.craft-stock-box span,.craft-stock-box strong,.recipe-note,.supplier-edit-title,.supplier-directory .location-name,.craft-order-provider,.currency-input:after){color:var(--v-sub)}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) :is(.good,.money.good){color:#365326}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) :is(.bad,.money.bad){color:#8b2f26}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) :is(.btn.good,.btn.danger){color:white}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .pill{background:#ebdcc0;color:#453622;border-color:#a78c60}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .pill.red{background:#f2d9cf;color:#742b22;border-color:#b77c6d}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .pill.green{background:#dce7cd;color:#314724;border-color:#879e70}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .pill.gold{background:#f3e3bc;color:#604617}
+main .view:where(:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy)) .stock-low{background:#f3d9ce!important;color:#6d281f!important}
 #dashboard .metric{padding:18px 16px;border-top:4px solid #a68a57;background:linear-gradient(145deg,#fff8e8,#efe0c2);min-height:132px}
 #dashboard .metric .label,#dashboard .metric .sub{color:#594a35;font-weight:600;letter-spacing:.15px;line-height:1.4}
 #dashboard .metric .label{font-size:12px}
@@ -114,3 +114,22 @@ main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pha
 @media(max-width:850px){.brand{padding:12px}.brand .seal{flex:none}.topbar{--panorama:clamp(130px,32vw,230px);padding:calc(var(--panorama) + 14px) 14px 14px}.topbar-bureau-shortcut{order:initial;margin:0}.topbar .date-badge{margin-left:auto}main{padding:16px 12px 45px}.dashboard-three>*{min-width:0}}
 @media(max-width:520px){.topbar>div:first-child{width:100%}.topbar p{font-size:12px;letter-spacing:.05em}.auth-actions{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.view{animation:none}}
+
+/* Priorité explicite aux composants particuliers et lisibilité des états. */
+#dashboard .metric.accent{background:linear-gradient(135deg,#455332,#303b25);color:#fff4db}
+#dashboard .metric.accent :is(.label,.value,.sub){color:#fff4db}
+.sidebar .brand .seal,.auth-card .seal{font-size:0}
+#history .table-wrap td,#history .table-wrap td strong{color:#2c241b}
+#history .table-wrap .pill.red{color:#742b22}
+#history .table-wrap .pill.green{color:#314724}
+#history .table-wrap .pill.gold{color:#604617}
+#users .user-table .status-pending{color:#674a16}
+#users .user-table .status-approved{color:#365326}
+#users .user-table .status-revoked{color:#8b2f26}
+#craft .craft-stock-box strong{color:#35291d}
+#dashboard .pricing-table .not-sold{color:#742b22}
+#bureau .bureau-gif-state,#bureau .bureau-gif-footer,#bureau .bureau-giphy-mark{color:#ddc8a8}
+#pharmacy .pharmacy-table th{font-size:12px}
+#pharmacy .pharmacy-table td{background:#faf3e3;color:#2c241b}
+@media(min-width:851px){.sidebar{overflow-y:auto}.sidebar .brand{padding:10px 6px}.sidebar .nav button{font-size:15px;min-height:28px}.sidebar #nav,.sidebar #privateNav{grid-auto-rows:minmax(28px,1fr)}}
+@media(max-height:820px) and (min-width:851px){.sidebar #nav,.sidebar #privateNav{flex:none}.sidebar .nav button{padding-block:7px}.sidebar .brand{padding-block:8px}}
