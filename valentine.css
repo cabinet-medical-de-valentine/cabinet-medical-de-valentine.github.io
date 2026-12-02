@@ -1,117 +1,116 @@
-/* Le registre de Valentine : encre de pin, papier de correspondance et laiton. */
-:root {
-  --pin: #193c34;
-  --pin-sombre: #102a25;
-  --lin: #f7f1df;
-  --laiton: #cfb47d;
-  --panel: #23332d;
-  --muted: #d3cbbb;
-  --gold: var(--laiton);
-}
-body {
-  background: linear-gradient(180deg,rgba(17,35,30,.83),rgba(17,30,26,.94)),
-              url("assets/valentine-vallee.webp") center center / cover fixed, #172c25;
-  color: #f5eedb;
-}
-.sidebar {
-  background: linear-gradient(150deg,#24463b,#122d27 58%,#10241f);
-  border-color: #9e8960;
-}
-.brand h1,.auth-card h2,.topbar h2,.section-title {
-  font-family: Baskerville, "Palatino Linotype", Palatino, Georgia, serif;
-}
-.brand h1,.nav button,.sidebar .user-box strong {color:#fff3d6}
-.brand p,.private-nav-title,.sidebar .mutedline {color:#ded0ad}
-.nav button.active,.nav button:hover {
-  background:#34574b;color:#fff9e6;border-color:#99885f;
-}
-.nav button.active {box-shadow:inset 3px 0 #e7cd91}
-.seal {
-  background: radial-gradient(circle,#234c3e 54%,#16372e 56%,#16372e 64%,#c9ac73 66%,#274738 70%);
-  color:#fff1c8;border-color:#ceb57e;box-shadow:0 0 0 2px #17382c,0 4px 12px #0005;
-}
-.topbar {
-  --panorama:clamp(145px,17vw,295px);
-  padding-top:calc(var(--panorama) + 18px);
-  border-color:#ae986d;
-  background:#193a31;
-  display:flex;flex-wrap:wrap;
-}
-.topbar::before {
-  inset:0 0 auto;
-  height:var(--panorama);
-  opacity:1;
-  background:#354a39 url("assets/valentine-cabinet.webp") center 40% / cover no-repeat;
-  border-bottom:2px solid #bba06b;
-}
-.topbar h2 {text-transform:none;letter-spacing:0;font-weight:600;line-height:1.1}
-.topbar p,.date-badge {color:#f3e4c1}
-.topbar-bureau-shortcut {
-  position:static;transform:none;min-width:0;background:#234637;color:#fff4d8;
-  border:1px solid #d5bd85;padding:11px 20px;
-}
-.card {background:#23332d;border-color:#7c795f}
-.card:before {border-color:#e4cf9e1a}
-.section-title,th,#pharmacy .pharmacy-table th {
-  background:#204438;color:#fff5da;border-color:#897a56;
-}
-.section-title small {color:#e1dbca}
-.metric {
-  background:linear-gradient(120deg,#f9f4e7,#e9e0ca);
-  border-top:3px solid #9a8151;
-}
-.metric .label,.metric .sub {color:#524c3d}
-.metric .label {font-weight:bold;letter-spacing:.06em}
-.metric .sub {font-size:.875rem;line-height:1.35}
-.metric .value {color:#1b3d31;font-variant-numeric:tabular-nums}
-.metric.accent {background:#1e4639;border-top-color:#e0c58f}
-.metric.accent .label,.metric.accent .sub,.metric.accent .value {color:#fff1ce}
-.btn,.btn.secondary,.btn.ghost {background:#25493d;color:#fff5db;border-color:#a99871}
-.btn.good {background:#315c42;color:white}
-.btn.danger {background:#773b30;color:white}
-.resource-name,.money {color:#f3ddb0}
-td {background:#26372f;color:#f8f2e4}
-tbody tr:hover td {background:#354a3e}
-.field label,.shared-font-size-label {color:#eee4cb;font-size:.875rem}
-.hint,.muted {color:#d1c9b8}
-input,textarea,select {
-  background:#fffbef;color:#202e27;border-color:#97876b;
-}
-input::placeholder,textarea::placeholder {color:#65665a;opacity:1}
-:where(button,input,select,textarea,a,[tabindex]):focus-visible {
-  outline:3px solid #e8ad4c;outline-offset:2px;
-}
-.auth-gate {
-  overflow:auto;align-items:safe center;padding:clamp(12px,4vw,48px);
-  background:linear-gradient(90deg,#152f27b8,#172b2585),url("assets/valentine-vallee.webp") center / cover,#234235;
-}
-.auth-card {
-  background:var(--lin);color:#233b30;border:1px solid #ab9466;
-  padding:clamp(20px,4vw,40px);box-shadow:0 20px 70px #0e1c19a6;
-}
-.auth-card:before {border:1px solid #a68b57;inset:7px}
-.auth-card .seal {margin:0 auto 16px}
-.auth-card h2 {text-transform:none;color:#183d32;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:0}
-.auth-card p {margin:9px 0 22px;color:#535747}
-.auth-card .field label,.auth-card .muted {color:#404b3e}
-.auth-card .access-status {color:#25382b;background:#e8e4d4;border-color:#9c906f}
-.auth-card .auth-message {color:#773929}
-.auth-card .auth-message:empty {min-height:0;margin:0}
-.auth-card .btn.secondary {background:#ebe5d3;color:#223f33;border-color:#89795a}
-#pharmacy .pharmacy-glass-ledger {background:#ece6d4}
-#pharmacy .pharmacy-restock,#pharmacy .pharmacy-count {background:#294b3b;color:white}
-@media(max-width:850px) {
-  .topbar {min-height:0;gap:12px}
-  .topbar-bureau-shortcut {order:initial;margin:0}
-  .topbar .date-badge {margin-left:auto}
-  .auth-card .seal {margin-inline:auto}
-}
-@media(max-width:520px) {
-  .topbar>div:first-child {width:100%}
-  .topbar p {font-size:.8rem;letter-spacing:.06em}
-  .auth-actions {grid-template-columns:1fr}
-  main,.dashboard-three>* {min-width:0}
-}
-.brand .seal,.auth-card .seal {
-  font-size:0;background:#16392f url("favicon.svg") center / contain no-repeat;
-}
+/* Valentine 1889 — habillage uniquement, indépendant des données et permissions. */
+:root{--ink:#2c241b;--ink-2:#3e3024;--panel:#3c2d23;--panel-2:#4c382a;--wood:#63432e;--wine:#713e36;--wine-2:#874d40;--gold:#a78952;--gold-2:#e8c98c;--paper:#f0e2c7;--paper-2:#fff5e3;--muted:#d6c6ad;--line:#bba47b;--shadow:0 12px 30px #251b1540;--v-paper:#faf3e3;--v-alt:#f0e4cd;--v-ink:#2c241b;--v-sub:#5b4b37;--v-border:#b5a080;--v-olive:#465332}
+body{background:radial-gradient(ellipse at 75% 0,#71634a 0,transparent 55%),linear-gradient(145deg,#45372a,#2e251e 85%);color:#fff4df;font-size:15px;line-height:1.45}
+.sidebar{background:linear-gradient(100deg,#2c1d16eb,#4b3324df 48%,#261b15eb),repeating-linear-gradient(91deg,#674b33 0 2px,#493325 2px 8px,#5b402c 8px 14px);border-right:2px solid #aa8957;box-shadow:6px 0 24px #20150e70}
+.brand{padding:18px 8px 19px;border:1px solid #b69a69;background:#eee0c4;box-shadow:inset 0 0 0 4px #d8c29a,0 6px 16px #0003;border-radius:4px}
+.brand h1{color:#35251a;font-size:20px;letter-spacing:.6px}
+.brand p{color:#5d4b35;letter-spacing:1.5px;font-weight:bold}
+.brand .seal,.auth-card .seal{font-size:0;background:#3f4a30 url("favicon.svg") center/contain no-repeat;border-color:#a88b58;box-shadow:0 0 0 3px #be9e64,0 3px 8px #0003}
+.nav{gap:5px}
+.nav button{color:#fff3df;border-bottom:1px solid #b99b6230;font-size:14px;line-height:1.4;padding-top:12px;padding-bottom:12px}
+.nav button:hover,.nav button.active{background:linear-gradient(90deg,#52613d,#3d492f);color:#fff9eb;border-color:#b4a176}
+.nav button.active{box-shadow:inset 4px 0 #e6c68b}
+.sidebar .user-box{background:#20170f90;border-color:#aa8957}
+.sidebar .user-box strong{color:#fff1d2}
+.sidebar .mutedline,.private-nav-title{color:#e0d1b6}
+.sidebar .sync-state.ok{color:#c3dfab}
+.sidebar .sync-state.bad{color:#ffb6a8}
+.sidebar .sync-state.busy{color:#f4d18c}
+.telegram{background:#f1e4c9;border-color:#ac8b55;color:#30241b}
+.telegram small{color:#703c31}
+main{padding:24px clamp(16px,2.4vw,36px) 60px}
+.topbar{--panorama:clamp(170px,20vw,300px);display:flex;flex-wrap:wrap;background:linear-gradient(100deg,#583328,#39281e);border:1px solid #b69a69;border-radius:5px;padding:calc(var(--panorama) + 18px) 22px 18px;gap:14px;box-shadow:0 8px 26px #20150e70}
+.topbar::before{inset:0 0 auto;height:var(--panorama);background:#8f9b83 url("assets/valentine-frontier.svg") center 52% / cover no-repeat;border-bottom:2px solid #c8a772;opacity:1}
+.topbar::after{left:10px;right:10px;bottom:5px;background:#d9bd87;opacity:.5}
+.topbar h2{color:#fff1d5;font-size:clamp(24px,2.5vw,36px);font-weight:700;text-transform:none;letter-spacing:.2px}
+.topbar p,.date-badge,.date-badge strong{color:#f5e5c7}
+.topbar-bureau-shortcut{position:static;transform:none;background:#455332;border-color:#c5b07c;color:#fff8e6;font-size:13px;min-width:0;padding:11px 20px}
+.card{background:#382a22;border-color:#b5a080;border-radius:4px;box-shadow:0 6px 18px #24181035}
+.section-title,#pharmacy .pharmacy-table th{background:linear-gradient(100deg,#63432e,#493125);color:#fff3dc;border-color:#ad9061;font-weight:700;font-size:17px}
+.section-title small{color:#f2dfbe}
+.btn,.btn.secondary,.btn.ghost{background:#465332;color:#fff8e7;border-color:#a8956c;font-size:12px}
+.btn.secondary,.btn.ghost{background:#664936;color:#fff6e2}
+.btn.good{background:#365738;color:#fff}
+.btn.danger{background:#783b32;color:#fff}
+input,textarea,select{background:#fffcf3;color:#29241c;border-color:#998363;font-size:14px}
+input::placeholder,textarea::placeholder{color:#685c49;opacity:1}
+:where(button,input,select,textarea,a,[tabindex]):focus-visible{outline:3px solid #d59d39;outline-offset:2px}
+.hint,.muted{color:#e0ceb3}
+td{background:#392c23;color:#fff3df;border-color:#9c80545c}
+tbody tr:hover td{background:#4b3b2d}
+th{background:#63432e;color:#fff4dc;border-color:#b3996b}
+.field label,.shared-font-size-label{color:#f3e5ce;font-size:13px}
+.resource-name,.money{color:#f7d99b}
+.footer{color:#e2d2b7;font-size:12px}
+/* Registres clairs, fond uni derrière le texte. Les modules illustrés gardent leurs propres surfaces. */
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .card{background:var(--v-paper);color:var(--v-ink)}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .card:before{border-color:#b5a08038}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) td{background:var(--v-paper);color:var(--v-ink);border-color:#c6b598}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) tbody tr:nth-child(even) td{background:var(--v-alt)}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) tbody tr:hover td{background:#e2d4b7}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.hint,.muted,.empty,.field label,.resource-name,.money,.smoke-color,.craft-stock-box span,.craft-stock-box strong,.recipe-note,.supplier-edit-title,.supplier-directory .location-name,.craft-order-provider,.currency-input:after){color:var(--v-sub)}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.good,.money.good){color:#365326}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.bad,.money.bad){color:#8b2f26}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) :is(.btn.good,.btn.danger){color:white}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill{background:#ebdcc0;color:#453622;border-color:#a78c60}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.red{background:#f2d9cf;color:#742b22;border-color:#b77c6d}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.green{background:#dce7cd;color:#314724;border-color:#879e70}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .pill.gold{background:#f3e3bc;color:#604617}
+main .view:not(#debts,#consultations,#notebooksAdmin,#bureau,#medicineGuide,#pharmacy) .stock-low{background:#f3d9ce!important;color:#6d281f!important}
+#dashboard .metric{padding:18px 16px;border-top:4px solid #a68a57;background:linear-gradient(145deg,#fff8e8,#efe0c2);min-height:132px}
+#dashboard .metric .label,#dashboard .metric .sub{color:#594a35;font-weight:600;letter-spacing:.15px;line-height:1.4}
+#dashboard .metric .label{font-size:12px}
+#dashboard .metric .sub{font-size:13px}
+#dashboard .metric .value{color:#59372a;font-size:clamp(23px,2.1vw,32px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#dashboard .metric.accent{background:linear-gradient(135deg,#455332,#303b25);border-top-color:#e2c28b}
+#dashboard .metric.accent :is(.label,.value,.sub){color:#fff4db}
+#dashboard #lowStockPanel strong,#dashboard #recentPanel strong,#users td strong{color:#35291d!important}
+#dashboard .dashboard-three .section-title{min-height:58px}
+#cashBig{color:#59372a!important}
+#movements [style*="color:#b7a17a"]{color:#594a35!important}
+.supplier-product{background:#eee0c3;color:#493722;border-color:#b4a078}
+.supplier-place-row td,.orders-table .supplier-group-row td{background:#624531!important;color:#fff3da!important;border-color:#9b8055}
+.supplier-place-row .supplier-product{background:#f2e3c6;color:#4e3825}
+.supplier-group-meta,.supplier-place-products small{color:#fff0d4}
+.supplier-group-total{background:#3f2a1e;color:#fff0d0}
+.supplier-empty-row td{color:#594a35!important}
+.orders-payment-summary{background:#e9d8b8;border-color:#ab9165}
+.orders-payment-summary :is(span,small,strong){color:#493722}
+.recipe-matrix td:first-child{background:#6c4531!important;color:#fff4db!important}
+.recipe-matrix input{background:#fffaf0;color:#2c241b}
+.pricing-table .not-sold{background:#f2d9cf;color:#742b22}
+.warning{background:#f3ded3;color:#702d24;border-color:#b57d6a}
+.westlegacy-panel h3,.westlegacy-panel p{color:#493722}
+#bureau .bureau-messages{background:#30241c}
+#bureau .bureau-message-head .bureau-author,#bureau .bureau-intro strong{color:#fff0cf}
+#bureau .bureau-grade,#bureau .bureau-time,#bureau .bureau-intro span,#bureau .bureau-empty,#bureau .bureau-file-size{color:#ddc8a8}
+#bureau .bureau-body{color:#fff3e0}
+#bureau .bureau-message:hover{background:#4a392c}
+.book-directory,.admin-notebook-index{background:#33251c;border-color:#a88b58}
+.book-divider summary,.admin-notebook-group summary{color:#fff0cc}
+.book-tab,.admin-notebook-link{color:#f6e5c6}
+.book-tab:hover,.book-tab.selected,.admin-notebook-link:hover,.admin-notebook-link.selected{background:#52613d;color:#fff9e9}
+.book-notice,.book-subtab{color:#f0d7ad}
+.book-paper{background:#f6e8ca;color:#392718}
+.book-dialog{background:#38291f;color:#fff2dc}
+#pharmacy .pharmacy-glass-ledger{background:#f7ecd5}
+#pharmacy .pharmacy-table td{background:#faf3e3;color:#2c241b}
+#pharmacy .pharmacy-remedy{color:#30281e}
+#pharmacy .pharmacy-price{color:#654922}
+#pharmacy .pharmacy-restock,#pharmacy .pharmacy-count{background:#465332;color:white}
+.debt-board .debt-field input{color:#f5ead0;background:#26352c}
+.debt-board .debt-field input::placeholder{color:#c6c2aa}
+.auth-gate{overflow:auto;align-items:safe center;padding:clamp(12px,4vw,48px);background:linear-gradient(#2c2118aa,#2c2118d4),url("assets/valentine-frontier.svg") center/cover,#3d3024}
+.auth-card{background:#faf3e3;color:#30251a;border:1px solid #ab9466;padding:clamp(20px,4vw,40px);box-shadow:0 20px 70px #21170fa6;border-radius:5px}
+.auth-card:before{border:1px solid #a68b57;inset:7px}
+.auth-card .seal{margin:0 auto 16px}
+.auth-card h2{text-transform:none;color:#4a3022;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:0}
+.auth-card p,.auth-card .field label,.auth-card .muted{color:#594a35}
+.auth-card .access-status{color:#3a3123;background:#eee1c8;border-color:#9c906f}
+.auth-card .auth-message{color:#773929}
+.auth-card .auth-message:empty{min-height:0;margin:0}
+.auth-card .btn.secondary{background:#e9ddc3;color:#392e22;border-color:#89795a}
+@media(min-width:1151px) and (max-width:1450px){#dashboard .grid.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.brand{padding:12px}.brand .seal{flex:none}.topbar{--panorama:clamp(130px,32vw,230px);padding:calc(var(--panorama) + 14px) 14px 14px}.topbar-bureau-shortcut{order:initial;margin:0}.topbar .date-badge{margin-left:auto}main{padding:16px 12px 45px}.dashboard-three>*{min-width:0}}
+@media(max-width:520px){.topbar>div:first-child{width:100%}.topbar p{font-size:12px;letter-spacing:.05em}.auth-actions{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.view{animation:none}}
