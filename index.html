@@ -1126,7 +1126,7 @@
   <link rel="stylesheet" href="medicine-guide.css?v=valentine-2">
   <link rel="stylesheet" href="valentine.css?v=heartlands-panorama-4" media="screen">
   <link rel="stylesheet" href="valentine-landscape.css?v=1" media="screen">
-  <link rel="stylesheet" href="valentine-contrast.css?v=3" media="screen">
+  <link rel="stylesheet" href="valentine-contrast.css?v=4" media="screen">
 <style id="valentine-book-readability">
 /* Couverture : typographie du carnet de Rhodes, illustration de Valentine inchangée. */
 #consultations #bookCover {
@@ -1202,6 +1202,59 @@
   #consultations #bookCover .book-cover-title small {font-size:clamp(9px,3vw,13px);letter-spacing:1px}
   #consultations #bookCover .book-cover-title em {font-size:clamp(12px,3vw,16px)}
   #consultations #bookCover > .book-cover-open {font-size:9px;letter-spacing:1px}
+}
+</style>
+<style id="valentine-surface-contrast">
+@media screen {
+  /* Chaque surface conserve son illustration et son contraste propre. */
+  #westlegacy .card-body.westlegacy-panel { color: #29231a !important; }
+  #westlegacy .card-body.westlegacy-panel h3 { color: #39291d !important; }
+  #westlegacy .card-body.westlegacy-panel :is(p,.hint,.muted,small) { color: #514638 !important; opacity: 1 !important; }
+  #westlegacy .card-body.westlegacy-panel a.btn { color: #fff6e3 !important; }
+  /* Panneaux sur papier : valeurs et indications, sans recolorer les bandeaux. */
+  main .card .card-body :is(.hint,.muted,.empty,.recipe-note,.supplier-edit-title,.craft-order-provider) { color: #514638; }
+  main .card .card-body .currency-input::after { color: #514638; }
+  #dashboard #lowStockPanel .pill { background: #39492e !important; color: #fff6e3 !important; }
+  #dashboard #lowStockPanel .pill.red { background: #842b24 !important; color: #fff6e3 !important; }
+  #dashboard #recentPanel strong { color: #713e18 !important; }
+  #dashboard .metric :is(.label,.value,.sub) { color: #29231a !important; }
+  #inventory .inventory-summary .pill, #users .inventory-summary .pill { color: #3c3225; }
+  #users .inventory-summary .pill.green { color: #315329; }
+  #users .inventory-summary .pill.red { color: #842b24; }
+  #users .inventory-summary .pill.gold, #inventory .inventory-summary .pill.gold { color: #5a431f; }
+  #suppliers .supplier-group-row .supplier-group-total { background: #263321 !important; color: #fff6e3 !important; }
+  #suppliers .supplier-place-row .supplier-product { background: #263321 !important; color: #fff6e3 !important; }
+  #suppliers .supplier-group-row .pill.gold, #suppliers .supplier-place-row .pill.gold { background: #eee0bb !important; color: #5a431f !important; }
+  #craft .recipe-note { color: #514638 !important; }
+  #recipes .recipe-matrix tbody td:first-child { background: #39492e !important; color: #fff6e3 !important; }
+  #recipes .recipe-matrix tbody td:first-child :is(strong,.resource-name,.hint,.muted) { color: #fff6e3 !important; }
+  #bureau .bureau-intro, #bureau .bureau-composer { color: #29231a; }
+  #bureau .bureau-composer { background: #e8ddc4 !important; }
+  #bureau .bureau-composer :is(input,textarea) { background: #fff9ed; color: #29231a; }
+  #bureau .bureau-composer :is(input,textarea)::placeholder { color: #514638; opacity: 1; }
+  #bureau .bureau-hint, #bureau .bureau-new-divider, #bureau .bureau-file-preview { color: #514638 !important; }
+  #bureau .bureau-gif-picker :is(input,textarea) { background: #fff9ed; color: #29231a; }
+  #bureau .bureau-gif-picker :is(.bureau-gif-state,.bureau-gif-footer,.bureau-gif-close,.bureau-giphy-brand) { color: #fff6e3 !important; }
+  /* Modules sombres : les écritures restent claires. */
+  #debts .debt-board .debt-table td { color: #fff6e3 !important; }
+  #debts .debt-board .debt-table td.debt-money { color: #ffe5a0 !important; }
+  #debts .debt-board .debt-table .debt-status.late { color: #ffc4bb !important; }
+  #debts .debt-board .debt-table .debt-status.ok { color: #c9efc8 !important; }
+  #debts .debt-board .debt-field input { background: #17231f !important; color: #fff6e3 !important; }
+  #debts .debt-board .debt-field input::placeholder { color: #e4dcc7 !important; opacity: 1; }
+  #medicineGuide .guide-admin { background: #263321; color: #fff6e3; }
+  #medicineGuide .guide-admin :is(label,.field label,.hint,.muted) { color: #fff6e3 !important; }
+  #medicineGuide .guide-admin :is(input,select,textarea) { background: #fff9ed; color: #29231a; }
+  #medicineGuide .guide-admin :is(input,textarea)::placeholder { color: #514638; opacity: 1; }
+  #medicineGuide :is(.guide-counter,#guideStatus), #consultations :is(#bookStatus,.book-navigation) { color: #fff6e3 !important; text-shadow: 0 1px 3px #000,0 1px 6px #000; }
+  #notebooksAdmin #adminNotebookIndex :is(.admin-notebook-link,.admin-notebook-group summary,.admin-notebook-group summary small) { color: #fff6e3 !important; opacity: 1; }
+  #notebooksAdmin .admin-notebook-paper :is(.empty,.muted,.hint) { color: #514638 !important; }
+  #consultations .book-paper :is(.book-kicker,.book-folio,.book-notice) { color: #514638 !important; }
+  #pharmacy .pharmacy-glass-ledger-foot, #pharmacy .pharmacy-empty { color: #514638 !important; }
+  .auth-card .access-status { color: #352c20 !important; }
+  .sidebar .sync-state.ok { color: #c0f1b3; }
+  .sidebar .sync-state.bad { color: #ffc1b6; }
+  .sidebar .sync-state.busy { color: #ffe2a0; }
 }
 </style>
 </head>
