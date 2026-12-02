@@ -31,10 +31,18 @@ body {
   color:#fff1c8;border-color:#ceb57e;box-shadow:0 0 0 2px #17382c,0 4px 12px #0005;
 }
 .topbar {
-  background:linear-gradient(90deg,#112f29 1%,rgba(17,47,41,.93) 34%,rgba(17,47,41,.25) 70%,rgba(15,35,30,.87)),
-             url("assets/valentine-vallee.webp") center 42% / cover;
-  min-height:104px;border-color:#ae986d;
+  --panorama:clamp(145px,17vw,295px);
+  padding-top:calc(var(--panorama) + 18px);
+  border-color:#ae986d;
+  background:#193a31;
   display:flex;flex-wrap:wrap;
+}
+.topbar::before {
+  inset:0 0 auto;
+  height:var(--panorama);
+  opacity:1;
+  background:#354a39 url("assets/valentine-cabinet.webp") center 40% / cover no-repeat;
+  border-bottom:2px solid #bba06b;
 }
 .topbar h2 {text-transform:none;letter-spacing:0;font-weight:600;line-height:1.1}
 .topbar p,.date-badge {color:#f3e4c1}
